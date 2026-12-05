@@ -1,2 +1,1 @@
-# chess-developer
-> this is what i code
+# i developing the chess things.
